@@ -2,6 +2,9 @@ from contenido import Contenido
 from cancion import Cancion
 from podcast import Podcast
 from artista import Artista
+from usuario import Usuario
+from album import Album
+from playlist import Playlist
 
 def main():
     # CREAR CANCIONES
@@ -20,6 +23,12 @@ def main():
 
     artista.mostrar_informacion()
 
+    # CREAMOS AL USUARIO
+    user1 = Usuario("niko","niko@gmail.com",True)
+    user1.mostrar_informacionU()
+    user1.crear_playlist("PIP")
+    user1.agregar_playlist("PIP")
+    user1.mostrar_informacionU()
 
 if __name__ == "__main__":
     main()
