@@ -26,8 +26,8 @@ def main():
     # CREAMOS AL USUARIO
     user1 = Usuario("niko","niko@gmail.com",True)
     user1.mostrar_informacionU()
-    user1.crear_playlist("PIP")
-    user1.agregar_playlist("PIP")
+    play1 = user1.crear_playlist("PIP")
+    user1.agregar_playlist(play1)
     user1.mostrar_informacionU()
 
 if __name__ == "__main__":
